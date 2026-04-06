@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ShapesActivity/ShapesActivity.vcxproj" Id="861ba122-3be0-45a2-a509-42f244e1ebe1" />
+</Solution>
